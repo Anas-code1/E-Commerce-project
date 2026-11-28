@@ -28,4 +28,4 @@ Open `http://127.0.0.1:8000/docs` for the FastAPI-generated API documentation. T
 
 ## Configuration and security
 
-A `.env` file is present in the repository tree. Do not copy its contents into documentation; rotate any real credentials in it and move configuration to an untracked local file before further sharing.
+Configure database and authentication settings using a local, untracked environment file. Never add real secrets to Git.
